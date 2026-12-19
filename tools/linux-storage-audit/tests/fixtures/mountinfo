@@ -1,0 +1,8 @@
+10 1 8:1 / / rw,relatime - ext4 /dev/fixture-root rw
+11 10 8:1 /var/cache /alias rw,relatime - ext4 /dev/fixture-root rw
+12 10 8:2 / /persist rw,relatime - ext4 /dev/fixture-data rw
+13 10 0:27 / /net rw,relatime - nfs server:/example rw
+14 10 0:30 / /proc rw,nosuid,nodev,noexec - proc proc rw
+15 10 0:33 / /run rw,nosuid,nodev - tmpfs tmpfs rw
+16 10 8:3 / /image ro,relatime - squashfs /dev/loop0 ro
+17 10 8:4 / /mount\040space rw,relatime - ext4 /dev/fixture-spaced rw

@@ -1,0 +1,6 @@
+10 1 179:2 / / ro - ext4 /dev/example2 ro
+11 10 179:4 / /persistent\040data rw - ext4 /dev/example4 rw
+12 10 0:18 / /volatile rw - tmpfs tmpfs rw
+13 10 0:19 / /nested rw - overlay overlay rw,lowerdir=/lower\:special:/lower2,upperdir=/persistent\040data/base,workdir=/persistent\040data/work
+14 10 0:20 / /etc rw - overlay overlay rw,lowerdir=/etc,upperdir=/nested/etc,workdir=/nested/.etc
+15 10 0:21 / /cache rw - overlay overlay rw,lowerdir=/cache,upperdir=/volatile/cache,workdir=/volatile/.cache
